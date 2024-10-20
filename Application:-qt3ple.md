@@ -1,0 +1,1 @@
+This page documents the structure of the `qt3ple` application.
